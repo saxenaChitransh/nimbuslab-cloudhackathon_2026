@@ -1,0 +1,14 @@
+{
+  "name": "nimbuslab-iaas-console",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NimbusLab — Mini IaaS Console for Cloud Hackathon 2026 (Problem 1)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix backend test",
+    "seed": "npm --prefix backend run seed"
+  }
+}
